@@ -1,0 +1,33 @@
+{
+ "cards":{
+ "intro":["PROLOG",0.5,"STAFF"],
+ "cast":["HAK_END1",0.5,"CAST","Karen|Yuki Akimoto","Hakaider|Jiro Okamoto","","Takashi Sakamoto","Takeshi Racing"],
+ "voice":["CG08",0.27,"VOICE CAST","Hakaider|Dai Matsumoto","Michael|Kazuhiko Inoue","Bijinder|Miki Nagasawa","Ant Gray / Gurjev|Shinichiro Miki","Silver Horse|Toshiharu Sakurai","Ruby|Yua Araki","Gil / Pink Hippopotamus|Ritsuo Sawa","Waruder|Takeshi Watabe"],
+ "voice2":["CG08",0.27,"VOICE CAST","Hakaider|Dai Matsumoto","Michael|Kazuhiko Inoue","Bijinder|Miki Nagasawa","Ant Gray / Gurjev|Shinichiro Miki","Gil / Pink Hippopotamus|Ritsuo Sawa","Waruder|Takeshi Watabe"],
+ "film":["CG03",0.5,"FILM CREW","Direction|Katsuro Onoue","Story|Toshiki Inoue","Screenplay|Mutsumi Nakano","Storyboards|Koichi Ohata","Camera|Masachika Takahashi","Lighting|Yoshimi Hosaka","Art|Kenji Kiue","Effects|Takumi Abe"],
+ "post":["CG24",0.53,"POST-PRODUCTION","Music|Ken Iwasaki","Recording|Jun Nakamura","Editing|Nobuaki Takahashi","CG|Nobuaki Koga","","#Compositing and Final Edit","Toei Video Center","#Production Support","Toei Tokyo Studios"],
+ "game":["CG06",0.42,"GAME DEVELOPMENT","#Producers","Yukihiko Takishima","Toyoaki Iwasaki","","#Directors","Naoya Tada","Yasushi Funakoshi","Naoki Kumagai"],
+ "design":["CG23",0.45,"CHARACTER DESIGN","Keita Amemiya","Yoshiro Harada","Crowd Co., Ltd.","","#Design Assistance","Kikakusha 104"],
+ "model":["CG21",0.45,"CHARACTER MODELING","Katsuhiko Abe","Yasushi Tochinoki","#CG Movie Director","Naoki Kumagai","#CG Movies","Yasushi Tochinoki","Jutan Kobayashi","Munenori Ezaki","Yoshiki Komabayashi"],
+ "motion":["CG17",0.5,"BACKGROUND MODELING","Hidenao Higa","Eriko Yamada","","#Character Animation","Katsuhiko Abe","Nobuhiko Yamada","Chiaki Nakanishi"],
+ "2d":["CG15",0.5,"2D GRAPHICS","Keiichi Yogo","Yae Nakayama","Nobuhiko Yamada","Yasuo Yamaguchi","Yoshihisa Fujita","Naoki Kumagai"],
+ "audio":["CG18",0.28,"VIDEO AUTHORING","Kazuo Tsukada","Michiyo Hama","Yoko Iwaki","","#Sound Composer","Noboru Okawara","CyberSound"],
+ "program":["CG22",0.61,"PROGRAMMING","Hisashi Inagaki","Tomoyoshi Furuya","Hidehiro Shibahara","Yasuo Suzuki"],
+ "produce":["CG01",0.3,"GENERAL PRODUCERS","Atsunori Yamaguchi","Naomasa Furukawa","Hiroshi Aso"],
+ "executive":["PROLOG",0.5,"EXECUTIVE PRODUCERS","Yoshisada Ishiguro","Tetsu Uemura","Haruki Nakayama"],
+ "original":["CG12",0.52,"ORIGINAL WORK","Shotaro Ishinomori","","#Feature Film Screenplay","Toshiki Inoue","#Feature Film Director","Keita Amemiya","#Film Production","Toei Co., Ltd."],
+ "developer":["CG11_1",0.5,"GAME DEVELOPMENT","Japan Media Programming Co., Ltd."],
+ "companies":["HAK_OP1",0.5,"PRODUCTION","Toei Video Co., Ltd.","Tohokushinsha Film Corporation","Sega Enterprises, Ltd."],
+ "executive2":["PROLOG",0.5,"EXECUTIVE PRODUCERS","Shoichiro Irimajiri","Yoji Ishii","Haruki Nakayama"],
+ "produce2":["CG01",0.3,"PRODUCERS","Atsunori Yamaguchi","Naomasa Furukawa","Hiroshi Aso"],
+ "game2":["CG06",0.42,"GAME DEVELOPMENT","#Producers","Hideshi Tatsuno","Kazunori Yamaji","Yukihiko Takishima","Toyoaki Iwasaki","#Directors","Naoya Tada","Yasushi Funakoshi","Gargoyle Mechanics, Inc."],
+ "design2":["CG15",0.5,"GRAPHICS DIRECTOR","Naoki Kumagai","","#2D Graphics","Naoki Kumagai","Keiichi Yogo","Yae Nakayama","Nobuhiko Yamada","Yasuo Yamaguchi","Yoshihisa Fujita"],
+ "motion2":["CG21",0.45,"CHARACTER MODELING","Katsuhiko Abe","Yasushi Tochinoki","","#Character Animation","Katsuhiko Abe","Nobuhiko Yamada","Chiaki Nakanishi"],
+ "model2":["CG17",0.5,"CG MOVIES","Naoki Kumagai","Yasushi Tochinoki","Akiko Kobayashi","Munenori Ezaki","Yoshiki Komabayashi","","#Background Modeling","Hidenao Higa","Eriko Yamada"],
+ "original2":["CG12",0.52,"ORIGINAL WORK","Shotaro Ishinomori","","#Feature Film Screenplay","Toshiki Inoue","#Feature Film Director","Keita Amemiya"],
+ "developer2":["CG11_1",0.5,"FILM PRODUCTION","Toei Co., Ltd.","","#Game Development","Japan Media Programming Co., Ltd."]
+ },
+ "STAFF":["intro","cast","voice","film","post","game","design","model","motion","2d","audio","program","produce","executive","original","developer","companies"],
+ "ED2PRJ_0":["intro","executive2","produce2","game2","program","design2","motion2","model2","audio","design","cast","voice2","film","post","original2","developer2","companies"],
+ "STAFF_frames":[0,100,184,247,359,454,545,636,731,818,907,998,1081,1178,1267,1357,1441]
+}

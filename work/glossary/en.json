@@ -1,0 +1,8 @@
+{
+ "references": ["https://en.wikipedia.org/wiki/Mechanical_Violator_Hakaider","https://www.mobygames.com/game/211621/mechanical-violator-hakaider-last-judgement/credits/sega-saturn/"],
+ "policy":"Use titles where voiced, including Lord and Professor. Ruby addresses Hakaider as Mister. Keep personal names without Japanese suffixes. The game script determines relationships. Unverified roles and genders remain unspecified.",
+ "characters":{"ハカイダー":"Hakaider","ギル":"Gil","ワルダー":"Waruder","ビジンダー":"Bijinder","ミカエル":"Michael","グルジェフ":"Gurjev","カレン":"Karen","シルバーホース":"Silver Horse","アントグレー":"Ant Gray","ピンクヒポポタマス":"Pink Hippopotamus","ルビー":"Ruby","ターコイズ":"Turquoise","アクアマリン":"Aquamarine","ジャスパー":"Jasper","フリント":"Flint","クリスタル":"Crystal","ペリドット":"Peridot","ラピスラズリ":"Lapis Lazuli","ダイヤモンド":"Diamond","ガーネット":"Garnet","サファイア":"Sapphire","オパール":"Opal"},
+ "groups":{"ウインズ":"the Winds","元老院":"the Senate","アリ":"Ants"},
+ "places":{"ジーザスタウン":"Jesus Town","バムブラスト":"Bam Blast","レリッシュフレッシュ":"Relish Fresh","地下水道":"sewers","コロシアム":"Colosseum","マゼンタゲート":"Magenta Gate","イノーマスビル跡":"Enormous Building ruins"},
+ "items":{"高周波爆弾":"High-Frequency Bomb","反物質シリンダー":"Antimatter Cylinder","通信端末":"terminal","本体":"System","カートリッジ":"Cartridge"}
+}
