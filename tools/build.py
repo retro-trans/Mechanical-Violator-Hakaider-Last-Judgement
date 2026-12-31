@@ -2,7 +2,7 @@ from textpatch import *
 from graphics import graphics
 import shutil,subprocess,os
 out=Path('work/output')
-version='0.1.6'
+version='0.8.0'
 edc=[];fw=[];bw=[0]*256
 for i in range(256):
  x=i

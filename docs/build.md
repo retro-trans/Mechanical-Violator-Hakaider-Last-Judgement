@@ -1,10 +1,10 @@
 # Mechanical Violator Hakaider — Last Judgement
 
-English test build 0.1.6 for Japanese Sega Saturn GS-9088 V1.001, 1996-11-08, disc 1 of 1. This is a local test build. No release was published.
+English release 0.8.0 for Japanese Sega Saturn GS-9088 V1.001, 1996-11-08, disc 1 of 1. The 0.8.0 patch and target Track 1 are byte-identical to the tested 0.1.6 build.
 
 ## Play or patch
 
-Open the CUE in work/output. The data and both audio tracks beside it are ready to test. Alternatively apply Hakaider-EN-0.1.6.xdelta with xdelta3 to an original raw Track 1, using a separate destination folder. Keep the original filenames and copy the original CUE and Tracks 2 and 3 into that folder. Never patch the CUE or audio tracks. The original files in the project root remain untouched. Avoid 0.1.0, which has a renderer bug.
+Open the CUE in work/output. The data and both audio tracks beside it are ready to test. Alternatively apply Hakaider-EN-0.8.0.xdelta with xdelta3 to an original raw Track 1, using a separate destination folder. Keep the original filenames and copy the original CUE and Tracks 2 and 3 into that folder. Never patch the CUE or audio tracks. The original files in the project root remain untouched. Avoid 0.1.0, which has a renderer bug.
 
 SHA-256 values for the supplied files in track order followed by the CUE
 

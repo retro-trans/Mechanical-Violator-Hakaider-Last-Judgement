@@ -1,5 +1,10 @@
 # Changes
 
+## 0.8.0
+
+- First English release for the Japanese Sega Saturn GS-9088 V1.001 disc. Includes translated dialogue, menus, artwork, results, spoken cutscenes and credits.
+- Added the full Track 1 xdelta and Retro Trans Automatic metadata. The game data and patch bytes match the tested 0.1.6 build. Only the release packaging and documentation changed.
+
 ## 0.1.6
 
 - B02. Translated the three shared shooting results labels in SPR/RES.BIN. Preserve the original sprite sizes, directory and palette.
